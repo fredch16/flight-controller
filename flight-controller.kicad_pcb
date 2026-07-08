@@ -189,7 +189,7 @@
 		(units
 			(unit
 				(name "A")
-				(pins "SH" "B1" "B12" "A1" "A12" "A9" "B4" "B9" "A4" "A5" "B5" "A7" "B7"
+				(pins "SH" "A1" "A12" "B1" "B12" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
 					"A6" "B6" "A8" "B8"
 				)
 			)
@@ -567,7 +567,7 @@
 		(at 177.92 74)
 		(descr "3-pin CPU fan Through hole pin header, see http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf")
 		(tags "pin header 3-pin CPU fan")
-		(property "Reference" "SERVO1"
+		(property "Reference" "S2"
 			(at 7.58 0.5 90)
 			(layer "F.SilkS")
 			(uuid "3573185c-0361-47e7-b00b-4602e550ff8b")
@@ -1526,6 +1526,14 @@
 		(path "/cf092559-f19c-4901-9fc1-767ff3a37da5")
 		(sheetname "/")
 		(sheetfile "flight-controller.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "18" "17" "16" "15" "3" "4" "5" "6" "7" "8" "10" "13" "14"
+					"1" "9" "19" "11" "12"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2049,9 +2057,9 @@
 			(at -8.75 0)
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U1-IO6-Pad5)")
+			(net "/STAT_LED")
 			(pinfunction "IO6_5")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "b738cbe7-501f-4bf6-96ef-e732f825f588")
 		)
 		(pad "6" smd rect
@@ -2387,7 +2395,7 @@
 		(at 177.92 65.5)
 		(descr "3-pin CPU fan Through hole pin header, see http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf")
 		(tags "pin header 3-pin CPU fan")
-		(property "Reference" "SERVO2"
+		(property "Reference" "S3"
 			(at 7.58 0.5 90)
 			(layer "F.SilkS")
 			(uuid "193ad64f-678c-4edc-ba41-bf76125d18f4")
@@ -2823,6 +2831,166 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "598fd3e9-0a8c-4d61-84e1-bfc99f8555f8")
+		(at 178.5875 57)
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R5"
+			(at 0 -1.65 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6fc49a73-407a-449b-bdc4-1bceed056db6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "866ab812-8d04-4a33-8375-6619bf2a5757")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07ad0708-cafb-44aa-9e13-e90d410dea62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a415431d-abf7-4ca0-9811-a8d3c188540b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f2cbb050-9cee-4648-8e4a-a3160f59d37e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/01132f49-96da-4777-9f80-7131b0cd75c2")
+		(sheetname "/")
+		(sheetfile "flight-controller.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d5f88d79-2101-4bd5-9c1d-e54030421e6c")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "149d5384-f1d9-4838-8508-e96a1851d6fb")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "81a87552-c6e1-4b68-a2d3-de500009b40c")
+		)
+		(fp_rect
+			(start -1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b30616d7-ed46-4a3e-8bfc-c847ea019828")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "03d91a52-027b-4e14-9b99-f3f2a38d0779")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "/STAT_LED")
+			(pintype "passive")
+			(uuid "18791309-02d4-4385-b4f3-aa488bccd597")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "Net-(D2-A)")
+			(pintype "passive")
+			(uuid "5f9ad929-c461-481b-b3f2-708951159cb6")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3569,6 +3737,229 @@
 			)
 		)
 	)
+	(footprint "LED_SMD:LED_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "a4c4a23d-e871-4cdc-9511-d1ef2003883e")
+		(at 206.5625 53.5)
+		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+		(tags "LED")
+		(property "Reference" "PWR"
+			(at -0.0625 2 0)
+			(layer "F.SilkS")
+			(uuid "7ecc45ef-5de2-4bc2-a43b-1afd1646fbab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ff55f03-69d5-4f7c-93c9-eceeb7f682d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d021e004-905c-4d4c-8b7e-232244410a1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61070954-e64a-4441-93d2-70596a4a310f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f45f69a5-cae3-4ea5-bb4f-37ce336d951e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63c171df-bf90-4d21-a794-30bbcef650e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(path "/b2716821-2d34-4589-b880-635f544d9835")
+		(sheetname "/")
+		(sheetfile "flight-controller.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.685 -0.96)
+			(end -1.685 0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d6cfdfb1-e6d0-4da2-b607-afdf18ecc41b")
+		)
+		(fp_line
+			(start -1.685 0.96)
+			(end 1 0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f1783dd6-a67e-48c2-9a5c-5431d0bc513f")
+		)
+		(fp_line
+			(start 1 -0.96)
+			(end -1.685 -0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1f605aca-0886-44b9-b29b-4a2e027f8e00")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "1b1e4a70-23c0-47cb-9439-be334a725a19")
+		)
+		(fp_line
+			(start -1 -0.3)
+			(end -1 0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4c34f889-0609-4d41-8aa9-410efc3bce40")
+		)
+		(fp_line
+			(start -1 0.6)
+			(end 1 0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cc54218f-c871-4be6-891a-8bc565a43bd3")
+		)
+		(fp_line
+			(start -0.7 -0.6)
+			(end -1 -0.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9fc5562e-61ec-46a1-941e-80c76ce78729")
+		)
+		(fp_line
+			(start 1 -0.6)
+			(end -0.7 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5b54b957-d525-4dc7-b9e1-848fb2c71ca0")
+		)
+		(fp_line
+			(start 1 0.6)
+			(end 1 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "39e44095-be2c-4037-a823-d995d10d43ff")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "75c2ebf1-f7e9-4ed4-b829-45d3c511962d")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.9375 0)
+			(size 0.975 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "K_1")
+			(pintype "passive")
+			(uuid "f1509dd9-8b9e-40f4-ad1f-963ab3031449")
+		)
+		(pad "2" smd roundrect
+			(at 0.9375 0)
+			(size 0.975 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D1-A)")
+			(pinfunction "A_2")
+			(pintype "passive")
+			(uuid "52a54c78-6f06-4d93-850f-1128d87b0928")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 		(layer "F.Cu")
 		(uuid "bb2c7a3e-f0d2-489e-898b-08320f2ba868")
@@ -4185,6 +4576,389 @@
 			)
 		)
 	)
+	(footprint "Resistor_SMD:R_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "d66f5052-3dff-47fe-91a7-0ea5c43697da")
+		(at 206.5875 51)
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R4"
+			(at 0 -1.65 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c2cbf831-3982-4914-86da-4e635805444c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65c9a2f9-3127-4705-a696-068d39b9c83a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "184f48ba-3a4b-467a-9f8c-92ad9b2af203")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05f2fa9b-f2ba-47a7-bbb9-3c9da453a0f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8bbd8131-e70b-4ee3-966e-db68bd4f368f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/61146f30-b60e-4528-b8f5-cf1dd6df00d2")
+		(sheetname "/")
+		(sheetfile "flight-controller.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4750a533-6ed7-4a19-9505-d3f390b33365")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "15a3db0c-8b2f-4470-8a5e-089c4372958e")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8045e5ec-8111-4b51-9504-6f5a0938eb4d")
+		)
+		(fp_rect
+			(start -1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "d44ebd3b-492e-4e64-8af3-e055d39ae5cd")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2713a73a-f8e3-47c2-a5a6-5916ddef3e62")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "+3.3V")
+			(pintype "passive")
+			(uuid "c10227a0-9a69-4fa0-b678-c1997962beaa")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "Net-(D1-A)")
+			(pintype "passive")
+			(uuid "a034118b-aa18-4615-8f03-7b98f17ab42d")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "e121a55f-3c35-4f92-b805-a702db945bb7")
+		(at 178.5625 59)
+		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+		(tags "LED")
+		(property "Reference" "STAT"
+			(at 3.4375 0 0)
+			(layer "F.SilkS")
+			(uuid "df9b4b97-6cb3-49d6-8c0b-8a18f4a01f08")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 1.65 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1236e163-6227-468c-87d0-8ac03d78f0cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26db74c4-dd97-43b0-8d0c-a0fc80f04b6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98942e38-e1d3-4674-9aa5-15521b44343b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c28a9d3c-9ee0-4b55-92e1-53d3df8e8a41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c052db32-e4ea-48fe-9fe2-985d69c54637")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(path "/7d9c4e16-272c-44b0-b9d7-f9f6ffc329ec")
+		(sheetname "/")
+		(sheetfile "flight-controller.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.685 -0.96)
+			(end -1.685 0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dc270ff6-79be-4703-8b4f-ed49663f3254")
+		)
+		(fp_line
+			(start -1.685 0.96)
+			(end 1 0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "92f68faf-fd8b-49b9-ad35-af631082967d")
+		)
+		(fp_line
+			(start 1 -0.96)
+			(end -1.685 -0.96)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fa9fde71-bdad-432c-9d42-4ede266aadc2")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "592c1c48-7087-4dd0-b130-e7a7c51445ac")
+		)
+		(fp_line
+			(start -1 -0.3)
+			(end -1 0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ef3da228-3e8a-4205-a1e8-64be1eb41521")
+		)
+		(fp_line
+			(start -1 0.6)
+			(end 1 0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7eaff5f5-1988-4d12-8e51-d3b115f97530")
+		)
+		(fp_line
+			(start -0.7 -0.6)
+			(end -1 -0.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6cc830b6-b710-4882-8cbf-440cfdb7b595")
+		)
+		(fp_line
+			(start 1 -0.6)
+			(end -0.7 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7e3f5ab7-774c-49b0-aaa8-a1cffea38bc1")
+		)
+		(fp_line
+			(start 1 0.6)
+			(end 1 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b50e7342-7330-47f6-ab13-4eb9f2d61081")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "446b500d-8e20-418a-ad94-481cd0f8f744")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.9375 0)
+			(size 0.975 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "K_1")
+			(pintype "passive")
+			(uuid "7721b47b-4071-4579-94b4-544995653438")
+		)
+		(pad "2" smd roundrect
+			(at 0.9375 0)
+			(size 0.975 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(D2-A)")
+			(pinfunction "A_2")
+			(pintype "passive")
+			(uuid "6a3f9198-f1e7-4e2e-8853-25577e448809")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "e2078e00-aac1-43f8-ae9c-17facdced609")
@@ -4762,6 +5536,14 @@
 		(uuid "004b6fd9-cf63-43b8-bb1e-f6a9267fb3bc")
 	)
 	(segment
+		(start 205.495 53.63)
+		(end 205.625 53.5)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "060808dd-add6-4c6f-ba51-65887f2be0de")
+	)
+	(segment
 		(start 204.972119 72.22)
 		(end 204.972119 69.35)
 		(width 0.25)
@@ -5010,6 +5792,22 @@
 		(uuid "a882128e-3228-4cd5-b30e-ff1ebc60bf15")
 	)
 	(segment
+		(start 177.625 59)
+		(end 177.625 60.175)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "a96f0283-c67d-4718-89a1-208b00722ff8")
+	)
+	(segment
+		(start 204.36 53.63)
+		(end 205.495 53.63)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "b27a8d3d-438e-4e79-a34d-90ad5b23dc65")
+	)
+	(segment
 		(start 178.25 36.75)
 		(end 178.6 36.4)
 		(width 0.25)
@@ -5072,6 +5870,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "d76da2d2-d1e1-4354-8767-885788470cbb")
+	)
+	(segment
+		(start 177.625 60.175)
+		(end 177.6 60.2)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "ea0ca57b-2029-42dc-ba5b-36dce4480d86")
 	)
 	(segment
 		(start 186.4 41)
@@ -5213,6 +6019,14 @@
 		(free yes)
 		(net "GND")
 		(uuid "88a5f800-6380-44d6-9b1d-c5ff4d1296d9")
+	)
+	(via
+		(at 177.6 60.2)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "9776bcb3-f474-481e-908a-8c0f509eb8b2")
 	)
 	(via
 		(at 183.07 37.5)
@@ -5982,6 +6796,14 @@
 		(uuid "42ab7168-c84d-4466-a5ea-7f0288d3f835")
 	)
 	(segment
+		(start 201.1 52.4)
+		(end 202.5 51)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "58256034-aab1-4de2-8522-048ce10d63f0")
+	)
+	(segment
 		(start 198.07 53.585)
 		(end 189.085 53.585)
 		(width 0.5)
@@ -6006,6 +6828,14 @@
 		(uuid "6bfb0964-9633-4000-9d65-0a6226e4ca5a")
 	)
 	(segment
+		(start 201.1 53.58)
+		(end 201.1 52.4)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "9096ed39-f1ee-46bd-bd4c-5aed9efc826f")
+	)
+	(segment
 		(start 180.65688 53.585)
 		(end 181.4 53.585)
 		(width 0.3)
@@ -6028,6 +6858,14 @@
 		(layer "F.Cu")
 		(net "+3.3V")
 		(uuid "bea9d03c-2892-41c2-b20a-64003ac52b37")
+	)
+	(segment
+		(start 202.5 51)
+		(end 205.675 51)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "c36bfe08-b93d-4774-83e1-56580b1832fa")
 	)
 	(segment
 		(start 188 52.5)
@@ -6453,6 +7291,118 @@
 		(net "/SERVO2")
 		(uuid "71fabf8d-a897-4b71-bd88-5804e7aefa54")
 	)
+	(segment
+		(start 180.5 54.5)
+		(end 180 55)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/STAT_LED")
+		(uuid "112a41d4-6cc9-443f-9a4e-e976596ab193")
+	)
+	(segment
+		(start 178.5 55)
+		(end 177.675 55.825)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/STAT_LED")
+		(uuid "5a999682-b0dd-4c66-b322-9105e1e4a783")
+	)
+	(segment
+		(start 177.675 55.825)
+		(end 177.675 57)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/STAT_LED")
+		(uuid "77e8bed2-c4f6-4809-bf4d-1020df40e3dd")
+	)
+	(segment
+		(start 192 42)
+		(end 193 43)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/STAT_LED")
+		(uuid "907b1483-a970-4109-8882-241913682582")
+	)
+	(segment
+		(start 190.5 42)
+		(end 192 42)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/STAT_LED")
+		(uuid "c5109157-ff3f-4219-9cdd-f60ef34483e9")
+	)
+	(segment
+		(start 192 54.5)
+		(end 180.5 54.5)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/STAT_LED")
+		(uuid "f18f4448-dfd2-4f5e-b418-97c6fcf7867e")
+	)
+	(segment
+		(start 180 55)
+		(end 178.5 55)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/STAT_LED")
+		(uuid "f25d7ad6-fcb7-4718-8914-8c098101aeae")
+	)
+	(segment
+		(start 193 43)
+		(end 193 52.5)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/STAT_LED")
+		(uuid "fda537ab-0a7c-4c51-9388-f664496b3f20")
+	)
+	(via
+		(at 192 54.5)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/STAT_LED")
+		(uuid "0bdaf9a5-e29c-464a-8cec-e37379c05829")
+	)
+	(via
+		(at 193 52.5)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/STAT_LED")
+		(uuid "bfe5e37d-a2ab-480d-8317-ede0aaddd5a2")
+	)
+	(segment
+		(start 193 53.5)
+		(end 192 54.5)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/STAT_LED")
+		(uuid "5141c268-6f97-4868-83b9-c854fe36b633")
+	)
+	(segment
+		(start 193 52.5)
+		(end 193 53.5)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/STAT_LED")
+		(uuid "56ca8159-7907-454c-a011-268cc9b626d5")
+	)
+	(segment
+		(start 207.5 53.5)
+		(end 207.5 51)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(D1-A)")
+		(uuid "74bc40ed-172d-4c47-9209-2414e0902bb3")
+	)
+	(segment
+		(start 179.5 57)
+		(end 179.5 59)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(D2-A)")
+		(uuid "d00dfbc0-79a3-456b-871e-3a88b1ee88f0")
+	)
 	(zone
 		(net "GND")
 		(layer "B.Cu")
@@ -6757,24 +7707,51 @@
 				(xy 186.978416 57.582951) (xy 187.082951 57.478416) (xy 187.165084 57.355495) (xy 187.221658 57.218913)
 				(xy 187.2505 57.073918) (xy 187.2505 56.926082) (xy 187.2505 56.926079) (xy 187.221659 56.781092)
 				(xy 187.221658 56.781091) (xy 187.221658 56.781087) (xy 187.165084 56.644505) (xy 187.165083 56.644504)
-				(xy 187.162753 56.638878) (xy 187.163614 56.63852) (xy 187.1505 56.58616) (xy 187.1505 46.556925)
-				(xy 187.170185 46.489886) (xy 187.222989 46.444131) (xy 187.250308 46.435308) (xy 187.291178 46.427177)
-				(xy 187.318913 46.421661) (xy 187.455495 46.365087) (xy 187.483462 46.346399) (xy 187.550137 46.325523)
-				(xy 187.552351 46.325503) (xy 188.248597 46.325503) (xy 188.315636 46.345188) (xy 188.351697 46.38061)
-				(xy 188.388245 46.435308) (xy 188.41705 46.478418) (xy 188.52158 46.582948) (xy 188.521584 46.582951)
-				(xy 188.644498 46.66508) (xy 188.644511 46.665087) (xy 188.781082 46.721656) (xy 188.781087 46.721658)
-				(xy 188.781091 46.721658) (xy 188.781092 46.721659) (xy 188.926079 46.7505) (xy 188.926082 46.7505)
-				(xy 189.07392 46.7505) (xy 189.171462 46.731096) (xy 189.218913 46.721658) (xy 189.355495 46.665084)
-				(xy 189.478416 46.582951) (xy 189.582951 46.478416) (xy 189.665084 46.355495) (xy 189.721658 46.218913)
-				(xy 189.7505 46.073918) (xy 189.7505 45.926082) (xy 189.7505 45.926079) (xy 189.721659 45.781092)
-				(xy 189.721658 45.781091) (xy 189.721658 45.781087) (xy 189.721656 45.781082) (xy 189.665087 45.644511)
-				(xy 189.665083 45.644504) (xy 189.614559 45.568888) (xy 189.593682 45.502214) (xy 189.612166 45.434834)
-				(xy 189.614531 45.431151) (xy 189.665084 45.355495) (xy 189.721658 45.218913) (xy 189.7505 45.073918)
-				(xy 189.7505 44.926082) (xy 189.7505 44.926079) (xy 189.721659 44.781092) (xy 189.721658 44.781091)
-				(xy 189.721658 44.781087) (xy 189.721656 44.781082) (xy 189.665087 44.644511) (xy 189.66508 44.644498)
-				(xy 189.582951 44.521584) (xy 189.582948 44.52158) (xy 189.478419 44.417051) (xy 189.478415 44.417048)
-				(xy 189.355501 44.334919) (xy 189.355488 44.334912) (xy 189.218917 44.278343) (xy 189.218907 44.27834)
-				(xy 189.07392 44.2495) (xy 189.073918 44.2495) (xy 188.926082 44.2495) (xy 188.92608 44.2495) (xy 188.781092 44.27834)
+				(xy 187.162753 56.638878) (xy 187.163614 56.63852) (xy 187.1505 56.58616) (xy 187.1505 54.421153)
+				(xy 191.1995 54.421153) (xy 191.1995 54.578846) (xy 191.230261 54.733489) (xy 191.230264 54.733501)
+				(xy 191.290602 54.879172) (xy 191.290609 54.879185) (xy 191.37821 55.010288) (xy 191.378213 55.010292)
+				(xy 191.489707 55.121786) (xy 191.489711 55.121789) (xy 191.620814 55.20939) (xy 191.620827 55.209397)
+				(xy 191.766498 55.269735) (xy 191.766503 55.269737) (xy 191.921153 55.300499) (xy 191.921156 55.3005)
+				(xy 191.921158 55.3005) (xy 192.078844 55.3005) (xy 192.078845 55.300499) (xy 192.233497 55.269737)
+				(xy 192.379179 55.209394) (xy 192.510289 55.121789) (xy 192.621789 55.010289) (xy 192.709394 54.879179)
+				(xy 192.769737 54.733497) (xy 192.791858 54.622282) (xy 192.82424 54.560375) (xy 192.825677 54.558911)
+				(xy 193.485858 53.898733) (xy 193.554312 53.796285) (xy 193.601463 53.682451) (xy 193.625501 53.561606)
+				(xy 193.625501 53.438393) (xy 193.625501 53.433283) (xy 193.6255 53.433257) (xy 193.6255 53.04235)
+				(xy 193.645185 52.975311) (xy 193.646398 52.973459) (xy 193.646809 52.972843) (xy 193.709394 52.879179)
+				(xy 193.769737 52.733497) (xy 193.8005 52.578842) (xy 193.8005 52.421158) (xy 193.8005 52.421155)
+				(xy 193.800499 52.421153) (xy 193.769738 52.26651) (xy 193.769737 52.266503) (xy 193.769735 52.266498)
+				(xy 193.709397 52.120827) (xy 193.70939 52.120814) (xy 193.621789 51.989711) (xy 193.621786 51.989707)
+				(xy 193.510292 51.878213) (xy 193.510288 51.87821) (xy 193.379185 51.790609) (xy 193.379172 51.790602)
+				(xy 193.233501 51.730264) (xy 193.233489 51.730261) (xy 193.078845 51.6995) (xy 193.078842 51.6995)
+				(xy 192.921158 51.6995) (xy 192.921155 51.6995) (xy 192.76651 51.730261) (xy 192.766498 51.730264)
+				(xy 192.620827 51.790602) (xy 192.620814 51.790609) (xy 192.489711 51.87821) (xy 192.489707 51.878213)
+				(xy 192.378213 51.989707) (xy 192.37821 51.989711) (xy 192.290609 52.120814) (xy 192.290602 52.120827)
+				(xy 192.230264 52.266498) (xy 192.230261 52.26651) (xy 192.1995 52.421153) (xy 192.1995 52.578846)
+				(xy 192.230261 52.733489) (xy 192.230264 52.733501) (xy 192.290602 52.879172) (xy 192.290609 52.879184)
+				(xy 192.353602 52.973459) (xy 192.359252 52.991505) (xy 192.369477 53.007415) (xy 192.373928 53.038374)
+				(xy 192.37448 53.040136) (xy 192.3745 53.04235) (xy 192.3745 53.189547) (xy 192.354815 53.256586)
+				(xy 192.338181 53.277228) (xy 191.941203 53.674205) (xy 191.87988 53.70769) (xy 191.877714 53.708141)
+				(xy 191.766508 53.730261) (xy 191.766498 53.730264) (xy 191.620827 53.790602) (xy 191.620814 53.790609)
+				(xy 191.489711 53.87821) (xy 191.489707 53.878213) (xy 191.378213 53.989707) (xy 191.37821 53.989711)
+				(xy 191.290609 54.120814) (xy 191.290602 54.120827) (xy 191.230264 54.266498) (xy 191.230261 54.26651)
+				(xy 191.1995 54.421153) (xy 187.1505 54.421153) (xy 187.1505 46.556925) (xy 187.170185 46.489886)
+				(xy 187.222989 46.444131) (xy 187.250308 46.435308) (xy 187.291178 46.427177) (xy 187.318913 46.421661)
+				(xy 187.455495 46.365087) (xy 187.483462 46.346399) (xy 187.550137 46.325523) (xy 187.552351 46.325503)
+				(xy 188.248597 46.325503) (xy 188.315636 46.345188) (xy 188.351697 46.38061) (xy 188.388245 46.435308)
+				(xy 188.41705 46.478418) (xy 188.52158 46.582948) (xy 188.521584 46.582951) (xy 188.644498 46.66508)
+				(xy 188.644511 46.665087) (xy 188.781082 46.721656) (xy 188.781087 46.721658) (xy 188.781091 46.721658)
+				(xy 188.781092 46.721659) (xy 188.926079 46.7505) (xy 188.926082 46.7505) (xy 189.07392 46.7505)
+				(xy 189.171462 46.731096) (xy 189.218913 46.721658) (xy 189.355495 46.665084) (xy 189.478416 46.582951)
+				(xy 189.582951 46.478416) (xy 189.665084 46.355495) (xy 189.721658 46.218913) (xy 189.7505 46.073918)
+				(xy 189.7505 45.926082) (xy 189.7505 45.926079) (xy 189.721659 45.781092) (xy 189.721658 45.781091)
+				(xy 189.721658 45.781087) (xy 189.721656 45.781082) (xy 189.665087 45.644511) (xy 189.665083 45.644504)
+				(xy 189.614559 45.568888) (xy 189.593682 45.502214) (xy 189.612166 45.434834) (xy 189.614531 45.431151)
+				(xy 189.665084 45.355495) (xy 189.721658 45.218913) (xy 189.7505 45.073918) (xy 189.7505 44.926082)
+				(xy 189.7505 44.926079) (xy 189.721659 44.781092) (xy 189.721658 44.781091) (xy 189.721658 44.781087)
+				(xy 189.721656 44.781082) (xy 189.665087 44.644511) (xy 189.66508 44.644498) (xy 189.582951 44.521584)
+				(xy 189.582948 44.52158) (xy 189.478419 44.417051) (xy 189.478415 44.417048) (xy 189.355501 44.334919)
+				(xy 189.355488 44.334912) (xy 189.218917 44.278343) (xy 189.218907 44.27834) (xy 189.07392 44.2495)
+				(xy 189.073918 44.2495) (xy 188.926082 44.2495) (xy 188.92608 44.2495) (xy 188.781092 44.27834)
 				(xy 188.781082 44.278343) (xy 188.64451 44.334913) (xy 188.644506 44.334915) (xy 188.644505 44.334916)
 				(xy 188.616537 44.353603) (xy 188.549863 44.37448) (xy 188.547649 44.3745) (xy 187.552351 44.3745)
 				(xy 187.485312 44.354815) (xy 187.483544 44.353658) (xy 187.455495 44.334916) (xy 187.455491 44.334914)
