@@ -76,7 +76,36 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "items_not_allowed|193550000|60200000|036c58f3-c831-4d6d-9a3c-e0c559952e18|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "items_not_allowed|194050000|60200000|53615621-bd5d-4bce-b46e-cc3841283f3f|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "items_not_allowed|194750000|58500000|2ac969d8-2266-4c58-8d57-62e517599b45|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "items_not_allowed|194750000|59000000|a1f4221a-2272-4a67-b58f-86132782175e|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "items_not_allowed|194750000|59500000|e31a0096-6411-4f4c-94b3-cc4903d17e00|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "items_not_allowed|195325000|59625000|b7bceee0-5abe-0487-0e56-4ae72d83c202|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "items_not_allowed|196300000|59375000|54c8994e-a56a-0662-0e68-f5d9ed8b6a53|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -171,7 +200,7 @@
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
           "td_ontrackend": false,
-          "td_onvia": true
+          "td_onvia": false
         }
       ],
       "teardrop_parameters": [
@@ -703,7 +732,7 @@
         "uuid": "d43447dc-247a-4cd0-9df8-02a6da79b4fe"
       }
     ],
-    "used_designators": "PWR_LED1,U2,U4,R3-7,#PWR7-8,#PWR13-14,#PWR20,#PWR22-33,D1-2,C4,C6-9,SW1",
+    "used_designators": "PWR_LED1,U2,U4,R3-7,#PWR7-8,#PWR13-14,#PWR20,#PWR22-33,D1-2,C4,C6-10,SW1",
     "variants": []
   },
   "sheets": [
